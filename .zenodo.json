@@ -1,0 +1,32 @@
+{
+  "title": "Two primes and five positive powers of two",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "license": "MIT",
+  "description": "<p>Every sufficiently large even integer X is the sum of two primes and exactly five positive powers of two, unconditionally. Let L = floor(log<sub>2</sub> X - sqrt(log<sub>2</sub> X)). The ordered count with exponents between 1 and L and weight (log p)(log p') exceeds XL<sup>5</sup>/1000. Repetitions are allowed.</p><p>A Fourier coefficient involving a signed cubic in the normalized doubling sum retains the target phase at fixed rational points. Averaging the initial and final blocks of the doubling orbit over numerators and offsets bounds the possible contribution of the middle block. This gives a power saving on each family of rational arcs for near-maximal character sums. Heath-Brown's zero-density estimates and character difference energy, combined with bounds for products of subsets of the factors, control the remaining levels.</p><p>A Bombieri-Vinogradov projection locates at least (log 2)/4 of the normalized prime-digit energy outside the fixed rational arcs where the doubling sum is small. Pairing denominators q and 3q gives a uniform lower bound for the signed rational sum. Direct arguments using the classical pointwise prime estimate yield weighted lower bounds of XL<sup>6</sup>/100 and XL<sup>7</sup>/10 for six and seven powers, respectively.</p>",
+  "keywords": [
+    "Goldbach-Linnik problem",
+    "additive number theory",
+    "powers of two",
+    "circle method",
+    "lacunary exponential sums",
+    "zero-density estimates",
+    "Dirichlet polynomials",
+    "character sums",
+    "Bombieri-Vinogradov theorem"
+  ]
+}
